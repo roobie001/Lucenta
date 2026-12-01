@@ -42,12 +42,13 @@ export function Footer() {
               <Wordmark className="h-10 w-auto" />
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-ink/60">
-              A concept for AI-assisted review of X-ray, CT, and MRI studies.
-              Currently seeking pilot partners.
+              AI-assisted radiology review platform for X-ray and CT studies,
+              built around radiologist verification. Onboarding pilot partners.
             </p>
-            <div className="mt-5 space-y-1.5 font-mono text-xs text-ink/40">
+            <div className="mt-5 space-y-1.5 font-mono text-xs text-ink/50">
+              <p className="font-semibold text-ink/75">Lucentaa Ltd</p>
               <p>admin@lucentaa.com</p>
-              <p>Lagos, Nigeria</p>
+              <p>52 Isaac John Street, Ikeja GRA, Lagos State 101233, Nigeria</p>
             </div>
           </div>
 
@@ -77,10 +78,10 @@ export function Footer() {
 
         <div className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 sm:flex-row">
           <p className="text-xs text-ink/40">
-            © 2026 Lucentaa. All rights reserved.
+            © 2026 Lucentaa Ltd. All rights reserved.
           </p>
           <p className="font-mono text-xs text-ink/30">
-            Concept-stage prototype. Not for clinical use, and not a substitute for clinical judgment.
+            Working prototype. Not cleared for standalone clinical diagnosis, and not a substitute for clinical judgment.
           </p>
         </div>
       </Container>

@@ -32,6 +32,14 @@ export default function ContactPage() {
               <div className="mt-8 space-y-6">
                 <div>
                   <span className="font-mono text-xs uppercase tracking-widest text-ink/45">
+                    Registered Company
+                  </span>
+                  <p className="mt-1 text-sm font-semibold text-ink/90">
+                    Lucentaa Ltd
+                  </p>
+                </div>
+                <div>
+                  <span className="font-mono text-xs uppercase tracking-widest text-ink/45">
                     Email
                   </span>
                   <p className="mt-1 text-sm text-ink/80">admin@lucentaa.com</p>
@@ -44,10 +52,10 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <span className="font-mono text-xs uppercase tracking-widest text-ink/45">
-                    Location
+                    Business Address
                   </span>
                   <p className="mt-1 text-sm leading-relaxed text-ink/80">
-                    Lagos, Nigeria
+                    52 Isaac John Street, Ikeja GRA, Lagos State 101233, Nigeria
                   </p>
                 </div>
               </div>

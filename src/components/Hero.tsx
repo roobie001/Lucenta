@@ -3,10 +3,10 @@ import { Container } from "./ui/Container";
 import { Eyebrow } from "./ui/Eyebrow";
 
 const badges = [
-  "Early Concept",
-  "Seeking Pilot Partners",
-  "DICOM Compatibility Planned",
-  "Based in Lagos, Nigeria",
+  "Working Prototype",
+  "Live Interactive Demo",
+  "DICOM & PACS Workflow",
+  "Lucentaa Ltd • 52 Isaac John Street, Ikeja GRA, Lagos State 101233, Nigeria",
 ];
 
 export function Hero() {
@@ -17,20 +17,20 @@ export function Hero() {
 
       <Container className="relative py-24 sm:py-32">
         <div className="mx-auto max-w-3xl text-center">
-          <Eyebrow>Early Concept</Eyebrow>
+          <Eyebrow>WORKING PROTOTYPE</Eyebrow>
 
           <h1 className="text-balance text-4xl font-bold leading-tight tracking-tight text-ink sm:text-5xl lg:text-6xl">
-            We&apos;re designing a first pass
+            We&apos;re building a first pass
             <br />
             <span className="text-teal-light">for every imaging study.</span>
           </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-balance text-base leading-relaxed text-ink/70 sm:text-lg">
-            Lucentaa is a concept for an AI tool that would flag candidate
-            findings on X-ray, CT, and MRI studies and move the urgent ones up
-            the worklist. A radiologist would review every flag before anything
-            reached a report. It is at an early stage, and we are seeking pilot
-            partners among healthcare providers.
+            Lucentaa is an AI-assisted radiology review platform that flags
+            candidate findings on CT and X-ray studies and prioritizes urgent
+            cases on the worklist. Radiologists review and confirm every flag
+            before sign-off. Our interactive prototype is live today, and we are
+            onboarding healthcare providers for clinical pilot validation.
           </p>
 
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">

@@ -20,10 +20,10 @@ export function AIWorkflow() {
             From incoming scan to reviewable summary.
           </h2>
           <p className="mt-4 text-balance text-ink/70">
-            The idea: when a study comes in, the pipeline runs on it
-            automatically, so candidate findings are already listed next to the
-            images when a radiologist opens the file. The example below is a
-            mockup with sample data, not real output.
+            When a study arrives, the triage pipeline runs automatically so
+            candidate findings and confidence scores appear alongside the scan
+            when a radiologist opens the workspace. Below is a sample study flow
+            from our interactive prototype.
           </p>
         </div>
 

@@ -11,7 +11,7 @@ export default function SignupPage() {
   return (
     <AuthShell
       title="Create your account"
-      description="Lucentaa is an early concept. An account gets you into a demo dashboard that uses sample data only."
+      description="Create an account to access the workspace, or explore our live interactive prototype at /demo with sample studies."
     >
       <SignupForm />
     </AuthShell>

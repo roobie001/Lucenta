@@ -4,24 +4,24 @@ import { Pill } from "./ui/Pill";
 
 const layers = [
   {
-    label: "01 / Intake (planned)",
+    label: "01 / Intake",
     title: "Imaging Intake",
     description:
-      "The plan is for studies to arrive by DICOM upload or from a hospital's PACS, with identifying details stripped and images normalized. The radiology team's routine would stay as it is.",
+      "Studies arrive via DICOM upload or hospital PACS intake, with identifying details stripped and images normalized so radiology teams keep their existing acquisition workflow.",
     tags: ["PACS Integration", "DICOM Parsing", "Auto De-identification"],
   },
   {
-    label: "02 / Analysis (planned)",
+    label: "02 / Analysis",
     title: "AI Analysis Engine",
     description:
-      "The AI models we are aiming to build would read each X-ray, CT, or MRI series, mark regions that may matter, and attach a confidence score to every detection.",
+      "Detection models analyze CT and X-ray series, localize candidate pathology regions, and attach confidence scores to prioritize urgent studies on the worklist.",
     tags: ["Multi-Modality Models", "Region Detection", "Confidence Scoring"],
   },
   {
-    label: "03 / Review (planned)",
+    label: "03 / Review",
     title: "Clinical Review Layer",
     description:
-      "In the intended design, flagged findings open in a viewer made for radiologists, with a prioritized worklist and overlays on the image. The radiologist confirms or dismisses each one, then signs off.",
+      "Flagged findings open in our interactive web viewer alongside a prioritized worklist and bounding-box overlays. The radiologist confirms or dismisses each flag before report sign-off.",
     tags: ["Prioritized Worklist", "Annotated Overlays", "Audit Trail"],
   },
 ];
@@ -31,14 +31,14 @@ export function PlatformLayers() {
     <section className="border-b border-white/10 py-24">
       <Container>
         <div className="mx-auto max-w-2xl text-center">
-          <Eyebrow>Planned Design</Eyebrow>
+          <Eyebrow>Platform Architecture</Eyebrow>
           <h2 className="text-balance text-3xl font-bold tracking-tight text-ink sm:text-4xl">
             Three stages between the scanner and the report.
           </h2>
           <p className="mt-4 text-balance text-ink/70">
-            This is the design we are working toward. Each stage has one job:
-            studies come in, the models look at them, and a radiologist decides
-            what stands. None of it is built yet.
+            Each stage has one job: studies enter intake, models surface
+            candidate findings, and a radiologist verifies what enters the final
+            report. Explore stage 03 live in our interactive prototype.
           </p>
         </div>
 

@@ -45,7 +45,7 @@ export default function PricingPage() {
       <PageHeader
         eyebrow="Pricing"
         title="Pricing depends on your department."
-        description="Lucentaa is an early concept, so there is no self-serve checkout and no public price list. If you'd like to be a pilot partner, tell us about your imaging department and we'll work out terms together."
+        description="Lucentaa is currently onboarding healthcare providers for pilot validation, so there is no self-serve checkout or public price list. Tell us about your imaging department and we'll scope pilot terms together."
       />
 
       <section className="py-24">

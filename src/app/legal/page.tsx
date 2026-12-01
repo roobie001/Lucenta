@@ -3,8 +3,9 @@ import { Container } from "@/components/ui/Container";
 import { PageHeader } from "@/components/ui/PageHeader";
 
 export const metadata: Metadata = {
-  title: "Legal | Lucentaa",
-  description: "Lucentaa's Privacy Policy and Terms of Service.",
+  title: "Legal | Lucentaa Ltd",
+  description:
+    "Privacy Policy and Terms of Service for Lucentaa Ltd, 52 Isaac John Street, Ikeja GRA, Lagos State 101233, Nigeria.",
 };
 
 export default function LegalPage() {
@@ -13,7 +14,7 @@ export default function LegalPage() {
       <PageHeader
         eyebrow="Legal"
         title="Privacy Policy & Terms of Service"
-        description="Last updated September 2026. Lucentaa is an early concept, so these terms will change as the project develops."
+        description="Last updated December 2026. Published by Lucentaa Ltd (52 Isaac John Street, Ikeja GRA, Lagos State 101233, Nigeria)."
       />
 
       <section className="py-24">
@@ -36,13 +37,15 @@ export default function LegalPage() {
                 <div>
                   <h3 className="text-base font-bold text-ink">1. Overview</h3>
                   <p className="mt-2">
-                    This Privacy Policy describes how Lucentaa (&quot;Lucentaa,&quot;
-                    &quot;we,&quot; &quot;us&quot;) collects, uses, and protects
-                    information in connection with our website and the concept
-                    it describes. Lucentaa is at an early concept stage and is
-                    not currently offered to any healthcare organization. If
-                    pilot agreements are signed in future, they may include
-                    additional terms governing patient and imaging data.
+                    This Privacy Policy describes how Lucentaa Ltd
+                    (&quot;Lucentaa,&quot; &quot;we,&quot; &quot;us&quot;),
+                    headquartered at 52 Isaac John Street, Ikeja GRA, Lagos
+                    State 101233, Nigeria, collects, uses, and protects
+                    information in connection with our website and working
+                    prototype. Lucentaa is currently in its working prototype
+                    and clinical pilot onboarding phase. Pilot agreements signed
+                    with healthcare organizations include dedicated terms
+                    governing patient and imaging data.
                   </p>
                 </div>
                 <div>
@@ -138,15 +141,15 @@ export default function LegalPage() {
                 </div>
                 <div>
                   <h3 className="text-base font-bold text-ink">
-                    2. Early Concept
+                    2. Working Prototype &amp; Sample Data
                   </h3>
                   <p className="mt-2">
-                    Lucentaa is an early-stage concept. The dashboard and
-                    examples on this site use sample data to illustrate the
-                    idea, and no model on this site produces real analysis.
-                    Lucentaa is not a finished product and is not available for
-                    clinical use. Features and descriptions may change as the
-                    project develops.
+                    Lucentaa is currently in its working prototype stage. The
+                    interactive workspace at /demo uses synthetic sample studies
+                    to demonstrate triage, image windowing, overlays, and
+                    structured report sign-off. Lucentaa is not cleared for
+                    standalone clinical diagnosis or routine patient care, and
+                    features may evolve during pilot validation.
                   </p>
                 </div>
                 <div>
@@ -202,8 +205,9 @@ export default function LegalPage() {
                     7. Contact
                   </h3>
                   <p className="mt-2">
-                    Questions about these terms can be directed to
-                    admin@lucentaa.com.
+                    Questions about these terms can be directed to Lucentaa Ltd
+                    at 52 Isaac John Street, Ikeja GRA, Lagos State 101233,
+                    Nigeria, or by email at admin@lucentaa.com.
                   </p>
                 </div>
               </div>

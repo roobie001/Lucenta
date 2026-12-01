@@ -7,14 +7,14 @@ import { PageHeader } from "@/components/ui/PageHeader";
 export const metadata: Metadata = {
   title: "Technology | Lucentaa",
   description:
-    "In plain language: what Lucentaa's AI is meant to do, which imaging formats it should read, and how we plan to handle patient data. Written for an early concept, not a finished product.",
+    "How Lucentaa's AI triage and review architecture works: supported imaging formats, DICOM/PACS workflow, and data protection standards for our working prototype and upcoming clinical pilots.",
 };
 
 const approachPoints = [
   {
-    title: "Early concept stage",
+    title: "Working prototype stage",
     description:
-      "No model has been clinically validated, and nothing has been tested with healthcare providers yet. Lucentaa is not cleared for diagnostic or clinical use.",
+      "Our interactive review workspace prototype is live at /demo using sample studies. Clinical validation with pilot healthcare providers is the next milestone; Lucentaa is not yet cleared for standalone diagnostic use.",
   },
   {
     title: "Assistive, not autonomous",
@@ -111,23 +111,24 @@ export default function TechnologyPage() {
     <>
       <PageHeader
         eyebrow="Technology"
-        title="How we plan to build it, in plain language."
-        description="Lucentaa is an early concept. This page covers what we intend the AI to do, what it should work with, how we plan to handle patient data, and what we expect to run on."
+        title="How we're building it, in plain language."
+        description="Lucentaa is in its working prototype stage. This page covers our AI triage approach, DICOM/PACS compatibility, patient data protection, and cloud infrastructure roadmap."
       />
 
       <section className="border-b border-white/10 py-24">
         <Container>
           <div className="mx-auto max-w-2xl text-center">
             <div className="mb-4 flex justify-center">
-              <Pill tone="amber">Early Concept Stage</Pill>
+              <Pill tone="teal">Working Prototype Stage</Pill>
             </div>
             <Eyebrow>AI Approach</Eyebrow>
             <h2 className="text-balance text-3xl font-bold tracking-tight text-ink sm:text-4xl">
               Assistive AI, with a radiologist deciding.
             </h2>
             <p className="mt-4 text-balance text-ink/70">
-              This is where things stand today: an early concept, with no
-              clinical testing done and no finished product.
+              Our interactive clinical review workspace is live with sample
+              studies, and we are onboarding healthcare providers for clinical
+              pilot validation.
             </p>
           </div>
           <PointList points={approachPoints} />

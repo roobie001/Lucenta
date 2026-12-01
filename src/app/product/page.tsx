@@ -9,7 +9,7 @@ import { ProductPreview } from "@/components/ProductPreview";
 export const metadata: Metadata = {
   title: "Product | Lucentaa",
   description:
-    "How Lucentaa is intended to work: a study is uploaded, AI models flag candidate findings, and a radiologist reviews each one. An early concept covering X-ray, CT, MRI, and reporting.",
+    "How Lucentaa works: studies enter intake, AI flags candidate findings with priority triage, and a radiologist reviews and confirms every finding before sign-off.",
 };
 
 const workflowSteps = [
@@ -29,7 +29,7 @@ const workflowSteps = [
     step: "03",
     title: "Clinical Review",
     description:
-      "A radiologist would go through each flagged finding in the viewer and confirm or dismiss it. Nothing would reach a report without that sign-off.",
+      "A radiologist reviews each flagged finding in the interactive viewer and confirms or dismisses it. Nothing reaches a finalized report without radiologist sign-off.",
   },
 ];
 
@@ -56,7 +56,7 @@ const useCases = [
     tag: "Reporting",
     title: "Structured Reporting Assist",
     description:
-      "Once a radiologist confirmed a finding, Lucentaa could fill in the matching fields of a structured report. Every field would stay editable.",
+      "Once a radiologist verifies a finding, Lucentaa populates the corresponding structured report text automatically while keeping every section editable.",
   },
 ];
 
@@ -73,7 +73,7 @@ export default function ProductPage() {
       <PageHeader
         eyebrow="Product"
         title="From incoming scan to a reviewed finding."
-        description="The concept: imaging teams keep the tools they already use, and Lucentaa adds one step between upload and sign-off, an automated first pass that a radiologist reviews."
+        description="Imaging teams keep the tools they already use, and Lucentaa adds an automated first pass between upload and sign-off that a radiologist reviews in our workspace."
       />
 
       <section className="border-b border-white/10 py-24">

@@ -19,7 +19,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Lucentaa | AI-Assisted Clinical Imaging Review",
   description:
-    "An early concept for AI-assisted review of X-ray, CT, and MRI studies, built around a radiologist confirming every finding. Currently seeking pilot partners.",
+    "Lucentaa Ltd builds an AI-assisted radiology review platform that flags candidate findings on CT and X-ray studies for radiologist confirmation. Interactive prototype live; onboarding pilot partners.",
   manifest: "/site.webmanifest",
   icons: {
     icon: [

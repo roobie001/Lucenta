@@ -128,7 +128,42 @@ export function ProductPreview() {
           ))}
         </div>
 
-        <div className="mt-12 flex justify-center">
+        <div className="mx-auto mt-10 max-w-6xl rounded-xl border border-[#1e293b] bg-[#0d131f] p-6 sm:p-8">
+          <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+            <h3 className="font-mono text-xs font-semibold uppercase tracking-widest text-[#14b8a6]">
+              What Works Today
+            </h3>
+            <span className="font-mono text-[11px] text-ink/50">
+              Available live in /demo with sample clinical datasets
+            </span>
+          </div>
+          <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-3">
+            <div className="rounded-lg border border-[#1e293b] bg-[#06090f] p-4">
+              <span className="font-mono text-xs font-bold text-[#14b8a6]">01</span>
+              <p className="mt-2 text-sm leading-relaxed text-ink/80">
+                Automated priority triage sorting across sample Chest CT, Head CT,
+                and Chest X-ray studies.
+              </p>
+            </div>
+            <div className="rounded-lg border border-[#1e293b] bg-[#06090f] p-4">
+              <span className="font-mono text-xs font-bold text-[#14b8a6]">02</span>
+              <p className="mt-2 text-sm leading-relaxed text-ink/80">
+                Interactive web-based scan viewer with window/level contrast
+                adjustment, zoom/pan, slice scrubbing, and toggleable
+                bounding-box/heatmap overlays with confidence scores.
+              </p>
+            </div>
+            <div className="rounded-lg border border-[#1e293b] bg-[#06090f] p-4">
+              <span className="font-mono text-xs font-bold text-[#14b8a6]">03</span>
+              <p className="mt-2 text-sm leading-relaxed text-ink/80">
+                Human-in-the-loop verification (Confirm Flag / Dismiss) that
+                dynamically updates structured radiology draft reports.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="mt-10 flex justify-center">
           <Link
             href="/demo"
             className="inline-flex items-center gap-2 rounded-md bg-[#14b8a6] px-7 py-3.5 text-sm font-semibold text-[#0a0f18] transition-all hover:bg-teal-light hover:shadow-[0_0_28px_rgba(20,184,166,0.35)]"
